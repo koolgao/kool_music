@@ -15,3 +15,7 @@ Reproductor ligero de música y vídeo sin anuncios para Android.
 ## 📥 Descarga (Android 8.0+)
 Descarga la última versión desde la sección de Releases:
 👉 **[Descargar última versión (APK)](https://github.com/koolgao/kool_music/releases/latest)**
+
+## 🌐 Más información
+- 📲 [Reproductor de música para móvil: info y descarga](https://kool-apk-scripts.aplicacion1.workers.dev/reproductor-musica-movil/)
+- 📱 [Catálogo de aplicaciones KOOL](https://kool-apk-scripts.aplicacion1.workers.dev/)
